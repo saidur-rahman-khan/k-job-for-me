@@ -1,0 +1,70 @@
+{
+  "version": "2.5.0",
+  "updated": "2026-10-18",
+  "packages": [
+    {
+      "platform": "chatgpt",
+      "kind": "skill",
+      "version": "2.5.0",
+      "file": "k-job-for-me-chatgpt-skill-2.5.0.zip",
+      "bytes": 46853,
+      "sha256": "87e4126e10be4ebf566d53c88b9c3aba48dde9d2064e771faa00f0ef8f800fec"
+    },
+    {
+      "platform": "chatgpt",
+      "kind": "plugin",
+      "version": "2.5.0",
+      "file": "k-job-for-me-chatgpt-plugin-2.5.0.zip",
+      "bytes": 62555,
+      "sha256": "3276071fe27247fee8132c012d4757568b4b2affa2b40954b5e4099477bfc30b"
+    },
+    {
+      "platform": "claude",
+      "kind": "skill",
+      "version": "2.5.0",
+      "file": "k-job-for-me-claude-skill-2.5.0.zip",
+      "bytes": 46517,
+      "sha256": "0ffe6992f34d469579df68b968d7546510b695ac41e673ce4ed825692ecb63d9"
+    },
+    {
+      "platform": "claude",
+      "kind": "plugin",
+      "version": "2.5.0",
+      "file": "k-job-for-me-claude-plugin-2.5.0.zip",
+      "bytes": 62111,
+      "sha256": "f478a5811faeb165ceb1dd3d4c2f75a400bdb411be1f8573547b7b53ed94223a"
+    },
+    {
+      "platform": "gemini",
+      "kind": "skill",
+      "version": "2.5.0",
+      "file": "k-job-for-me-gemini-skill-2.5.0.zip",
+      "bytes": 31280,
+      "sha256": "e879a164bff0e3d3a7da140831803c1f8d7c7207c0ca75057a6a8db22c1b2cb5"
+    },
+    {
+      "platform": "gemini",
+      "kind": "extension",
+      "version": "2.5.0",
+      "file": "k-job-for-me-gemini-extension-2.5.0.zip",
+      "bytes": 47171,
+      "sha256": "215f0d879d8df98a448ca1876932951223d51bd6181ca7190e531f05975db0fb"
+    },
+    {
+      "platform": "perplexity",
+      "kind": "skill",
+      "version": "2.5.0",
+      "file": "k-job-for-me-perplexity-skill-2.5.0.zip",
+      "bytes": 30500,
+      "sha256": "a945f8530de4583109d4e9485a28ed532df59de09c0fed7e991cae5e0598f66c"
+    },
+    {
+      "platform": "perplexity",
+      "kind": "plugin",
+      "version": "2.5.0",
+      "file": "k-job-for-me-perplexity-plugin-2.5.0.zip",
+      "bytes": 31272,
+      "sha256": "54aef9407750d9354400af0e4a226c98130f4700ffa0e17f748d9af99f41878d"
+    }
+  ]
+}
