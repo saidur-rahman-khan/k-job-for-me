@@ -1,3 +1,5 @@
+![K-Job for Me — A job search that starts with you. Your career in South Korea.](logo.png)
+
 # K-Job for Me
 
 **A job search that starts with you.**
