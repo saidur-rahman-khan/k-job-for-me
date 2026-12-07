@@ -1,6 +1,6 @@
 # Installation and updates
 
-Reviewed against the linked provider documentation on **16 November 2026**. Package contents remain version **2.5.0**, dated **18 October 2026**. Account availability, labels and administrative controls can change; follow your host's current official instructions if they differ.
+Reviewed against the linked provider documentation on **16 November 2026**. Downloads are version **2.5.1**, released **7 December 2026**. Account availability, labels and administrative controls can change; follow your host's current official instructions if they differ.
 
 Download one individual platform ZIP from [README.md](README.md). Do not upload this repository's source archive or GitHub's whole-repository ZIP. Installing both the standalone skill and bundled plugin is normally unnecessary.
 
@@ -44,7 +44,7 @@ Source: [Create & manage skills for Gemini Apps](https://support.google.com/gemi
 
 This package is for the terminal application, not Gemini Apps. Install and sign in to Gemini CLI through its official documentation, then:
 
-1. Extract `k-job-for-me-gemini-extension-2.5.0.zip`.
+1. Extract `k-job-for-me-gemini-extension-2.5.1.zip`.
 2. Keep the resulting `k-job-for-me` folder intact.
 3. From its parent directory, run in your terminal:
 
@@ -62,8 +62,8 @@ Source: [Gemini CLI extension reference](https://geminicli.com/docs/extensions/r
 
 Both editions require a plan that includes **Computer** and any necessary organization upload permissions. They do not install into ordinary Perplexity Search.
 
-- **Skill:** upload `k-job-for-me-perplexity-skill-2.5.0.zip`, which has `SKILL.md` at its root.
-- **Plugin:** upload `k-job-for-me-perplexity-plugin-2.5.0.zip`, which has `plugin.json` and a bundled `skills/k-job-for-me` directory.
+- **Skill:** upload `k-job-for-me-perplexity-skill-2.5.1.zip`, which has `SKILL.md` at its root.
+- **Plugin:** upload `k-job-for-me-perplexity-plugin-2.5.1.zip`, which has `plugin.json` and a bundled `skills/k-job-for-me` directory.
 
 In Computer, open **Plugins → Add custom → Upload plugin or skill**. Upload the chosen ZIP and confirm K-Job for Me appears under Installed and is enabled. If Plugins is not yet available, the standalone skill can use **Customize → Skills → Create skill → Upload skill**. No remote connector is bundled. Start a Computer task and explicitly ask it to use K-Job for Me.
 

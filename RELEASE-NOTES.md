@@ -1,4 +1,10 @@
-# Version 2.5.0 — GitHub distribution
+# Version 2.5.1 — 7 December 2026
+
+- Added TalentLink to the directory for international hiring.
+- Added Hibrain.net and UNIJOBS and grouped them with Jobs.ac.kr under academic and research sources.
+- Updated the eight platform packages, the package-only source archive and their checksums to match the website distribution.
+
+## Version 2.5.0
 
 Original website distribution: **18 October 2026**.  
 GitHub publication preparation: **16 November 2026**.

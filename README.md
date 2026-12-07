@@ -12,17 +12,17 @@ Developed and designed by **[Md. Saidur Rahman Khan](https://www.researchgate.ne
 
 ## Download an edition
 
-**Package version: 2.5.0 · Original distribution date: 18 October 2026**  
-GitHub documentation reviewed: 16 November 2026.
+**Package version: 2.5.1 · Released 7 December 2026**  
+This update adds TalentLink for international hiring and groups Hibrain.net, UNIJOBS and Jobs.ac.kr under academic and research sources.
 
 Choose **one edition per assistant**. A plugin bundles the career skill; you do not also need its standalone skill. These are the original website ZIPs, with unchanged bytes and SHA-256 checksums.
 
 | Assistant | Standalone skill | Plugin / extension | Intended host |
 | --- | --- | --- | --- |
-| ChatGPT | [Download skill](k-job-for-me-chatgpt-skill-2.5.0.zip?raw=true) | [Download plugin](k-job-for-me-chatgpt-plugin-2.5.0.zip?raw=true) | Eligible ChatGPT surface/workspace with upload access |
-| Claude | [Download skill](k-job-for-me-claude-skill-2.5.0.zip?raw=true) | [Download plugin](k-job-for-me-claude-plugin-2.5.0.zip?raw=true) | Claude skills or custom plugins, subject to account controls |
-| Gemini | [Download Apps skill](k-job-for-me-gemini-skill-2.5.0.zip?raw=true) | [Download CLI extension](k-job-for-me-gemini-extension-2.5.0.zip?raw=true) | Skill: Gemini Apps; extension: Gemini CLI |
-| Perplexity | [Download Computer skill](k-job-for-me-perplexity-skill-2.5.0.zip?raw=true) | [Download Computer plugin](k-job-for-me-perplexity-plugin-2.5.0.zip?raw=true) | Perplexity Computer; not ordinary Search |
+| ChatGPT | [Download skill](k-job-for-me-chatgpt-skill-2.5.1.zip?raw=true) | [Download plugin](k-job-for-me-chatgpt-plugin-2.5.1.zip?raw=true) | Eligible ChatGPT surface/workspace with upload access |
+| Claude | [Download skill](k-job-for-me-claude-skill-2.5.1.zip?raw=true) | [Download plugin](k-job-for-me-claude-plugin-2.5.1.zip?raw=true) | Claude skills or custom plugins, subject to account controls |
+| Gemini | [Download Apps skill](k-job-for-me-gemini-skill-2.5.1.zip?raw=true) | [Download CLI extension](k-job-for-me-gemini-extension-2.5.1.zip?raw=true) | Skill: Gemini Apps; extension: Gemini CLI |
+| Perplexity | [Download Computer skill](k-job-for-me-perplexity-skill-2.5.1.zip?raw=true) | [Download Computer plugin](k-job-for-me-perplexity-plugin-2.5.1.zip?raw=true) | Perplexity Computer; not ordinary Search |
 
 If GitHub shows a file page, use its **Download raw file** control. **Code → Download ZIP** downloads the whole repository; that ZIP is not an installable skill or plugin. This repository is a distribution hub, not a single plugin or marketplace: use the individual packages above rather than importing the repository URL as a plugin.
 
@@ -47,7 +47,7 @@ No K-Job API key or publisher-hosted MCP server is required. Your assistant's su
 
 ## Inspect, adapt and verify
 
-- [Source archive](k-job-for-me-source-2.5.0.zip?raw=true): the platform-specific instruction sources, references, package metadata, relevant assets and original packaging script. Extract to inspect or adapt; it is not an installer.
+- [Source archive](k-job-for-me-source-2.5.1.zip?raw=true): the platform-specific instruction sources, references, package metadata, relevant assets and original packaging script. Extract to inspect or adapt; it is not an installer.
 - [Package manifest](manifest.json): filenames, versions, sizes and hashes of all eight installable packages.
 - [SHA256SUMS.txt](SHA256SUMS.txt): original website checksums for the installable ZIPs.
 - [SOURCE-SHA256SUMS.txt](SOURCE-SHA256SUMS.txt): checksum of the separately prepared source archive.
@@ -55,7 +55,7 @@ No K-Job API key or publisher-hosted MCP server is required. Your assistant's su
 - [RELEASE-NOTES.md](RELEASE-NOTES.md): provenance and GitHub publication notes.
 - [NOTICE.md](NOTICE.md): creator attribution and existing reuse terms.
 
-Linux: run `sha256sum -c SHA256SUMS.txt` from the directory containing all eight ZIPs. On macOS use `shasum -a 256 -c SHA256SUMS.txt`. On Windows PowerShell use `Get-FileHash .\k-job-for-me-chatgpt-skill-2.5.0.zip -Algorithm SHA256` and compare the value with the manifest.
+Linux: run `sha256sum -c SHA256SUMS.txt` from the directory containing all eight ZIPs. On macOS use `shasum -a 256 -c SHA256SUMS.txt`. On Windows PowerShell use `Get-FileHash .\k-job-for-me-chatgpt-skill-2.5.1.zip -Algorithm SHA256` and compare the value with the manifest.
 
 ## Limitations and privacy
 
