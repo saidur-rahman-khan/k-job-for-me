@@ -2,6 +2,8 @@
 
 # K-Job for Me
 
+**[Install K-Job for Me in the OpenAI Plugin Store](https://chatgpt.com/plugins/plugin_asdk_app_6b0068fc3d188191b73f7f1d3c36628d?search=k-job)**
+
 **A job search that starts with you.**
 
 Reusable skills, plugins and a Gemini CLI extension for job research and employment preparation for international students and graduates in South Korea.
@@ -9,10 +11,6 @@ Reusable skills, plugins and a Gemini CLI extension for job research and employm
 Developed and designed by **[Md. Saidur Rahman Khan](https://www.researchgate.net/profile/Md-Saidur-Rahman-Khan)**. An independent research prototype under K-AI PBL, Yeungnam University.
 
 [Website](https://k-job-for-me.k-ai-pbl-0481.chatgpt.site/) · [Downloads & setup](https://k-job-for-me.k-ai-pbl-0481.chatgpt.site/downloads) · [Installation guide](INSTALLATION.md) · [Examples](EXAMPLES.md) · [Support](https://k-job-for-me.k-ai-pbl-0481.chatgpt.site/support)
-
-## Install on ChatGPT
-
-K-Job for Me is available in the OpenAI Plugin Store. [Install K-Job for Me on ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0068fc3d188191b73f7f1d3c36628d?search=k-job).
 
 ## Download an edition
 
