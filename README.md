@@ -10,6 +10,10 @@ Developed and designed by **[Md. Saidur Rahman Khan](https://www.researchgate.ne
 
 [Website](https://k-job-for-me.k-ai-pbl-0481.chatgpt.site/) · [Downloads & setup](https://k-job-for-me.k-ai-pbl-0481.chatgpt.site/downloads) · [Installation guide](INSTALLATION.md) · [Examples](EXAMPLES.md) · [Support](https://k-job-for-me.k-ai-pbl-0481.chatgpt.site/support)
 
+## Install on ChatGPT
+
+K-Job for Me is available in the OpenAI Plugin Store. [Install K-Job for Me on ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0068fc3d188191b73f7f1d3c36628d?search=k-job).
+
 ## Download an edition
 
 **Package version: 2.5.1 · Released 7 December 2026**  
@@ -38,12 +42,12 @@ These describe the instructions in the packages, not a guarantee that every mode
 
 ## Start using it
 
-1. Download the package for your assistant and follow [INSTALLATION.md](INSTALLATION.md).
+1. Install K-Job for Me on ChatGPT from the store link above, or download the edition for your assistant and follow [INSTALLATION.md](INSTALLATION.md).
 2. Prepare your profile on the [website](https://k-job-for-me.k-ai-pbl-0481.chatgpt.site/) or use the editable template in [EXAMPLES.md](EXAMPLES.md).
 3. Enable available web search / grounding for current postings, select K-Job for Me where offered, and send your profile with a job-search request.
 4. Check original postings and confirm uncertain requirements before applying yourself.
 
-No K-Job API key or publisher-hosted MCP server is required. Your assistant's subscription, quotas, tools and permissions still apply. Downloads do not enable unavailable tools or automatically connect accounts. ChatGPT and Claude packages include a small optional offline Python score calculator; Gemini and Perplexity packages contain no executable scripts.
+The manual downloads require no K-Job API key or publisher-hosted MCP server. Your assistant's subscription, quotas, tools and permissions still apply. Downloads do not enable unavailable tools or automatically connect accounts. ChatGPT and Claude packages include a small optional offline Python score calculator; Gemini and Perplexity packages contain no executable scripts.
 
 ## Inspect, adapt and verify
 
@@ -59,7 +63,7 @@ Linux: run `sha256sum -c SHA256SUMS.txt` from the directory containing all eight
 
 ## Limitations and privacy
 
-This is an independent project, not an employment agency or immigration authority, and is not affiliated with OpenAI, Anthropic, Google or Perplexity. GitHub publication does not mean provider review, approval or marketplace listing. No cross-platform installation or live end-to-end job-search test is claimed by this release.
+This is an independent project, not an employment agency or immigration authority, and is not affiliated with OpenAI, Anthropic, Google or Perplexity. The marketplace listing applies to the ChatGPT store edition. No cross-platform installation or live end-to-end job-search test is claimed by this release.
 
 Only share the profile details necessary for your request. Do not include passport/ARC numbers, passwords, verification codes or banking information. Prompts, browsing queries, attachments and optional connected-tool actions are processed under the policies of your assistant and the services you use. Public GitHub issues should contain only non-sensitive bug reports.
 
